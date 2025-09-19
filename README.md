@@ -2,6 +2,7 @@
     <img width="25" align="left" src='https://www.gifcen.com/wp-content/uploads/2022/09/naruto-gif-4.gif' />
     <h2>  Hello there!&nbsp; I'm Nicola </h2>
 </div>
+
 ---
 
 :man_technologist: I'm a computer scientist, amateur photographer and manga enthusiast :sparkles:
