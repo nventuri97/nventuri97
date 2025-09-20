@@ -1,5 +1,5 @@
 <div>
-    <img width="25" align="left" src='https://www.gifcen.com/wp-content/uploads/2022/09/naruto-gif-4.gif' />
+    <img width="40" margin="50" align="left" src='https://www.gifcen.com/wp-content/uploads/2022/09/naruto-gif-4.gif' />
     <h2>  Hello there!&nbsp; I'm Nicola </h2>
 </div>
 
